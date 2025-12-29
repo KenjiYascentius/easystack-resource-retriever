@@ -2,3 +2,6 @@ last_sync.txt
 zoho copy.py
 output.json
 .gitignore
+.gitignore
+*.jsonl
+.env
